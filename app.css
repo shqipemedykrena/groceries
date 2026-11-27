@@ -128,3 +128,7 @@ dialog input,dialog select{width:100%}
 .hint.tiny{font-size:12px;margin-top:0}
 /* reCAPTCHA badge hidden; the sign-in screen names reCAPTCHA instead, as Google allows */
 .grecaptcha-badge{visibility:hidden}
+#catList{max-height:40vh;overflow-y:auto;margin-top:10px}
+#catList .del{margin-right:0}
+#catMsg{margin:10px 0 0}
+.foot{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}

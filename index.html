@@ -71,7 +71,7 @@
     </form>
     <p class="hint" data-t="foodsHint"></p>
     <div id="foods"></div>
-    <div class="foot"><button class="link" id="outBtn" data-t="signOut"></button></div>
+    <div class="foot"><button class="link" id="catBtn" data-t="categories"></button> <button class="link" id="outBtn" data-t="signOut"></button></div>
   </section>
   <section id="vDishes" hidden>
     <button class="btn wide" id="newDish" data-t="newDishBtn"></button>
@@ -116,6 +116,17 @@
       <button type="submit" class="btn" data-t="save"></button>
     </div>
   </form>
+</dialog>
+<dialog id="dlgCat">
+  <h3 data-t="categories"></h3>
+  <form id="catF" class="newfood">
+    <input id="catName" maxlength="30" required data-tp="catName" autocomplete="off">
+    <button type="submit" class="btn" data-t="add"></button>
+  </form>
+  <div id="catMsg" class="note" hidden></div>
+  <div id="catList"></div>
+  <p class="hint" data-t="catHint"></p>
+  <div class="acts"><button type="button" class="btn ghost" id="catClose" data-t="close"></button></div>
 </dialog>
 <dialog id="dlgDone">
   <h3 data-t="finishQ"></h3>

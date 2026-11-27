@@ -10,7 +10,7 @@ const T={
 sq:{appName:"Pazari ynë",tagline:"Lista e familjes",tabFoods:"Ushqimet",tabDishes:"Gatimet",tabShop:"Pazari",
  loginIntro:"Hyr një herë. Aplikacioni të mban mend.",idLabel:"ID-ja jote",passphrase:"Fraza sekrete",numbers8:"8 shifrat",signIn:"Hyr",need8:"Shkruaj saktësisht 8 shifra.",forgotInfo:"Harrove frazën ose shifrat? Pyet administratorin e listës.",captcha:"Mbrohet nga reCAPTCHA e Google.",
  badLogin:"ID-ja, fraza ose shifrat nuk janë të sakta.",waitMin:m=>`Shumë përpjekje të gabuara. Prit ${m} min.`,tooMany:"Shumë përpjekje. Hyrja është ndalur përkohësisht. Provo më vonë.",noNet:"Nuk ka internet. Provo sërish kur të kesh sinjal.",
- addFind:"Shto ose gjej një ushqim",add:"Shto",foodsHint:"Prek rrethin për ta vënë ushqimin në listën e blerjes.",signOut:"Dil",
+ addFind:"Shto ose gjej një ushqim",add:"Shto",foodsHint:"Prek rrethin për ta vënë ushqimin në listën e blerjes.",signOut:"Dil",categories:"Kategoritë",newCategory:"+ Kategori e re…",catName:"Emri i kategorisë",noCats:"Ende pa kategori të tuat.",catHint:"Ushqimet e një kategorie të fshirë kalojnë te Të tjera.",catExists:"Kjo kategori ekziston tashmë.",close:"Mbyll",
  noFoods:"Ende pa ushqime.<br>Shkruaj një emër lart, zgjidh grupin dhe shtyp Shto.",noMatch:n=>`Nuk ka ushqim me emrin “${n}”.<br>Shtyp Shto për ta ruajtur.`,
  newDishBtn:"+ Gatim i ri",dishesHint:"Shtyp “Shto në listë” dhe të gjithë përbërësit shkojnë në listën e blerjes.",noDishes:"Ende pa gatime.<br>Shtyp “Gatim i ri”, jepi një emër dhe zgjidh ushqimet.",
  addToList:"Shto në listë",onList:"✓ Në listë",edit:"Ndrysho",noFoodsYet:"Ende pa ushqime",newDish:"Gatim i ri",editDish:"Ndrysho gatimin",dishName:"Emri i gatimit",dishExample:"P.sh. Tavë kosi",
@@ -25,7 +25,7 @@ sq:{appName:"Pazari ynë",tagline:"Lista e familjes",tabFoods:"Ushqimet",tabDish
 en:{appName:"Our Shopping",tagline:"The family list",tabFoods:"Foods",tabDishes:"Dishes",tabShop:"Shop",
  loginIntro:"Sign in once. The app remembers you.",idLabel:"Your ID",passphrase:"Passphrase",numbers8:"8 numbers",signIn:"Sign in",need8:"Type exactly 8 numbers.",forgotInfo:"Forgot your passphrase or numbers? Ask the list's admin.",captcha:"Protected by Google reCAPTCHA.",
  badLogin:"The ID, passphrase or numbers are not right.",waitMin:m=>`Too many wrong tries. Wait ${m} min.`,tooMany:"Too many tries. Sign-in is paused for a while. Try again later.",noNet:"No internet. Try again when you have signal.",
- addFind:"Add or find a food",add:"Add",foodsHint:"Tap the circle to put a food on the shopping list.",signOut:"Sign out",
+ addFind:"Add or find a food",add:"Add",foodsHint:"Tap the circle to put a food on the shopping list.",signOut:"Sign out",categories:"Categories",newCategory:"+ New category…",catName:"Category name",noCats:"No categories of your own yet.",catHint:"Foods in a deleted category move to Other.",catExists:"This category already exists.",close:"Close",
  noFoods:"No foods yet.<br>Type a name above, pick a group and tap Add.",noMatch:n=>`No food called “${n}”.<br>Tap Add to save it.`,
  newDishBtn:"+ New dish",dishesHint:"Tap “Add to list” and all foods of that dish go on the shopping list.",noDishes:"No dishes yet.<br>Tap “New dish”, give it a name and pick its foods.",
  addToList:"Add to list",onList:"✓ On list",edit:"Edit",noFoodsYet:"No foods yet",newDish:"New dish",editDish:"Edit dish",dishName:"Dish name",dishExample:"For example: Lentil soup",
@@ -40,7 +40,7 @@ en:{appName:"Our Shopping",tagline:"The family list",tabFoods:"Foods",tabDishes:
 nl:{appName:"Onze boodschappen",tagline:"De lijst van het gezin",tabFoods:"Producten",tabDishes:"Gerechten",tabShop:"Winkel",
  loginIntro:"Log één keer in. De app onthoudt je.",idLabel:"Jouw ID",passphrase:"Wachtzin",numbers8:"8 cijfers",signIn:"Inloggen",need8:"Typ precies 8 cijfers.",forgotInfo:"Wachtzin of cijfers vergeten? Vraag de beheerder van de lijst.",captcha:"Beschermd door Google reCAPTCHA.",
  badLogin:"ID, wachtzin of cijfers kloppen niet.",waitMin:m=>`Te vaak fout geprobeerd. Wacht ${m} min.`,tooMany:"Te veel pogingen. Inloggen is tijdelijk gepauzeerd. Probeer het later opnieuw.",noNet:"Geen internet. Probeer het opnieuw als je bereik hebt.",
- addFind:"Product toevoegen of zoeken",add:"Toevoegen",foodsHint:"Tik op het rondje om een product op de boodschappenlijst te zetten.",signOut:"Uitloggen",
+ addFind:"Product toevoegen of zoeken",add:"Toevoegen",foodsHint:"Tik op het rondje om een product op de boodschappenlijst te zetten.",signOut:"Uitloggen",categories:"Categorieën",newCategory:"+ Nieuwe categorie…",catName:"Naam van de categorie",noCats:"Nog geen eigen categorieën.",catHint:"Producten uit een verwijderde categorie gaan naar Overig.",catExists:"Deze categorie bestaat al.",close:"Sluiten",
  noFoods:"Nog geen producten.<br>Typ hierboven een naam, kies een groep en tik op Toevoegen.",noMatch:n=>`Geen product met de naam “${n}”.<br>Tik op Toevoegen om het op te slaan.`,
  newDishBtn:"+ Nieuw gerecht",dishesHint:"Tik op “Op de lijst” en alle producten van dat gerecht komen op de boodschappenlijst.",noDishes:"Nog geen gerechten.<br>Tik op “Nieuw gerecht”, geef het een naam en kies de producten.",
  addToList:"Op de lijst",onList:"✓ Op de lijst",edit:"Wijzigen",noFoodsYet:"Nog geen producten",newDish:"Nieuw gerecht",editDish:"Gerecht wijzigen",dishName:"Naam van het gerecht",dishExample:"Bijvoorbeeld: Linzensoep",
@@ -55,7 +55,7 @@ nl:{appName:"Onze boodschappen",tagline:"De lijst van het gezin",tabFoods:"Produ
 de:{appName:"Unser Einkauf",tagline:"Die Liste der Familie",tabFoods:"Lebensmittel",tabDishes:"Gerichte",tabShop:"Einkauf",
  loginIntro:"Einmal anmelden. Die App merkt sich dich.",idLabel:"Deine ID",passphrase:"Passphrase",numbers8:"8 Ziffern",signIn:"Anmelden",need8:"Gib genau 8 Ziffern ein.",forgotInfo:"Passphrase oder Ziffern vergessen? Frag den Verwalter der Liste.",captcha:"Geschützt durch Google reCAPTCHA.",
  badLogin:"ID, Passphrase oder Ziffern stimmen nicht.",waitMin:m=>`Zu viele falsche Versuche. Warte ${m} Min.`,tooMany:"Zu viele Versuche. Die Anmeldung ist vorübergehend gesperrt. Versuche es später erneut.",noNet:"Kein Internet. Versuche es erneut, wenn du Empfang hast.",
- addFind:"Lebensmittel hinzufügen oder suchen",add:"Hinzufügen",foodsHint:"Tippe auf den Kreis, um ein Lebensmittel auf die Einkaufsliste zu setzen.",signOut:"Abmelden",
+ addFind:"Lebensmittel hinzufügen oder suchen",add:"Hinzufügen",foodsHint:"Tippe auf den Kreis, um ein Lebensmittel auf die Einkaufsliste zu setzen.",signOut:"Abmelden",categories:"Kategorien",newCategory:"+ Neue Kategorie…",catName:"Name der Kategorie",noCats:"Noch keine eigenen Kategorien.",catHint:"Lebensmittel einer gelöschten Kategorie wandern zu Sonstiges.",catExists:"Diese Kategorie gibt es schon.",close:"Schließen",
  noFoods:"Noch keine Lebensmittel.<br>Gib oben einen Namen ein, wähle eine Gruppe und tippe auf Hinzufügen.",noMatch:n=>`Kein Lebensmittel namens „${n}“.<br>Tippe auf Hinzufügen, um es zu speichern.`,
  newDishBtn:"+ Neues Gericht",dishesHint:"Tippe auf „Auf die Liste“ und alle Zutaten des Gerichts kommen auf die Einkaufsliste.",noDishes:"Noch keine Gerichte.<br>Tippe auf „Neues Gericht“, gib ihm einen Namen und wähle die Zutaten.",
  addToList:"Auf die Liste",onList:"✓ Auf der Liste",edit:"Ändern",noFoodsYet:"Noch keine Zutaten",newDish:"Neues Gericht",editDish:"Gericht ändern",dishName:"Name des Gerichts",dishExample:"Zum Beispiel: Linsensuppe",
@@ -72,6 +72,10 @@ const pick=()=>{try{const s=localStorage.getItem("lang");if(T[s])return s}catch(
 let lang=pick();
 const t=(k,...a)=>{const v=T[lang][k]??T.en[k];return typeof v==="function"?v(...a):v};
 const gName=g=>T[lang].groups[GROUPS.indexOf(g)]??g;
+// Your own categories live in the database (collection "groups"); the built-in ones are fixed.
+let customGroups=[]; // [{id,name,at}]
+const allGroups=()=>[...GROUPS.slice(0,-1),...customGroups.map(c=>c.name).filter(n=>!GROUPS.includes(n)),"Other"];
+const NEW_GROUP="__new__";
 
 const $=id=>document.getElementById(id);
 // FRAMEGUARD: the app refuses to run inside another website's frame (stops click-tricking).
@@ -80,13 +84,22 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 // Each copy of the header gets its own colour ids, so both copies show their colours.
 [...document.querySelectorAll(".heroSlot")].forEach((slot,i)=>{slot.outerHTML=$("heroTpl").innerHTML.replaceAll("__","_"+i)});
 
+function fillGroupSelects(){
+  const all=allGroups();
+  for(const s of document.querySelectorAll(".grpSel")){
+    const v=s.value;
+    s.innerHTML=all.map(g=>`<option value="${esc(g)}">${esc(gName(g))}</option>`).join("")+`<option value="${NEW_GROUP}">${esc(t("newCategory"))}</option>`;
+    s.value=all.includes(v)?v:(v&&v!==NEW_GROUP?"Other":all[0]);
+    s.dataset.last=s.value;
+  }
+}
 function applyLang(){
   document.documentElement.lang=lang;
   for(const el of document.querySelectorAll("[data-t]"))el.innerHTML=t(el.dataset.t);
   for(const el of document.querySelectorAll("[data-tp]"))el.placeholder=t(el.dataset.tp);
   for(const s of document.querySelectorAll(".langSel"))s.value=lang;
   for(const c of document.querySelectorAll(".langCode"))c.textContent=lang.toUpperCase();
-  for(const s of document.querySelectorAll(".grpSel")){const v=s.value;s.innerHTML=GROUPS.map(g=>`<option value="${esc(g)}">${esc(gName(g))}</option>`).join("");if(v)s.value=v}
+  fillGroupSelects();
   document.title=t("appName");
 }
 for(const s of document.querySelectorAll(".langSel"))s.onchange=()=>{lang=s.value;try{localStorage.setItem("lang",lang)}catch(e){}applyLang();render()};
@@ -106,15 +119,16 @@ const auth=initializeAuth(app,{persistence:indexedDBLocalPersistence});
 const fs=initializeFirestore(app,{localCache:persistentLocalCache({tabManager:persistentMultipleTabManager()})});
 const col=collection(fs,"foods");
 const dcol=collection(fs,"dishes");
+const gcol=collection(fs,"groups");
 
-let foods=new Map(), dishes=new Map(), editId=null, view="foods", unsub=null, dunsub=null, draft=null, toastT=null, noteKey="", flying=new Set();
+let foods=new Map(), dishes=new Map(), editId=null, view="foods", unsub=null, dunsub=null, gunsub=null, catFor=null, draft=null, toastT=null, noteKey="", flying=new Set();
 const toast=m=>{$("toast").textContent=m;$("toast").hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>$("toast").hidden=true,2200)};
 const note=k=>{noteKey=k||"";$("note").hidden=!k;$("note").textContent=k?t(k):""};
 const lmsg=m=>{$("lMsg").hidden=!m;$("lMsg").textContent=m||""};
 
-const grpIdx=g=>{const i=GROUPS.indexOf(g);return i<0?GROUPS.length:i};
+const grpIdx=g=>{const a=allGroups(),i=a.indexOf(g);return i<0?a.length-1:i};
 const sorted=arr=>arr.sort((a,b)=>grpIdx(a.group)-grpIdx(b.group)||a.name.localeCompare(b.name));
-const byGroup=arr=>{const m=new Map();for(const f of sorted(arr)){const g=GROUPS.includes(f.group)?f.group:"Other";if(!m.has(g))m.set(g,[]);m.get(g).push(f)}return m};
+const byGroup=arr=>{const m=new Map();for(const f of sorted(arr)){const g=allGroups().includes(f.group)?f.group:"Other";if(!m.has(g))m.set(g,[]);m.get(g).push(f)}return m};
 const fail=e=>note(e&&e.code==="permission-denied"?"denied":"saveFail");
 
 // Writes are not awaited: the screen updates at once, and Firebase sends them when there is signal.
@@ -230,7 +244,7 @@ $("foods").onclick=e=>{
   if(d.tog)save(id,f.onList?{onList:false,inBasket:false,qty:1}:{onList:true,inBasket:false,qty:1});
   else if(d.inc)save(id,{qty:Math.min(99,f.qty+1)});
   else if(d.dec)save(id,f.qty>1?{qty:f.qty-1}:{onList:false,inBasket:false,qty:1});
-  else if(d.edit){editId=id;$("eName").value=f.name;$("eGrp").value=GROUPS.includes(f.group)?f.group:"Other";$("dlgEdit").showModal()}
+  else if(d.edit){editId=id;$("eName").value=f.name;$("eGrp").value=allGroups().includes(f.group)?f.group:"Other";$("eGrp").dataset.last=$("eGrp").value;$("dlgEdit").showModal()}
 };
 $("editF").onsubmit=()=>{const n=$("eName").value.trim();if(editId&&n)save(editId,{name:n,group:$("eGrp").value})};
 $("eCancel").onclick=()=>$("dlgEdit").close();
@@ -287,6 +301,43 @@ $("dishes").onclick=e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.dataset.dadd)toggleDish(b.dataset.dadd);else if(b.dataset.dedit)openDish(b.dataset.dedit);
 };
+
+// ----- Your own categories -----
+const MAX_GROUPS=40;
+function renderCats(){
+  $("catList").innerHTML=customGroups.length?customGroups.map(c=>`<div class="row"><span class="name">${esc(c.name)}</span><button type="button" class="del" data-cdel="${esc(c.id)}">${esc(t("delete"))}</button></div>`).join(""):`<div class="empty small">${esc(t("noCats"))}</div>`;
+}
+function openCats(fromSelect){catFor=fromSelect||null;$("catName").value="";$("catMsg").hidden=true;renderCats();$("dlgCat").showModal()}
+$("catBtn").onclick=()=>openCats(null);
+$("catClose").onclick=()=>$("dlgCat").close();
+$("catF").onsubmit=e=>{
+  e.preventDefault();
+  const name=$("catName").value.trim().replace(/\s+/g," ");if(!name)return;
+  const taken=allGroups().some(g=>g.toLowerCase()===name.toLowerCase()||gName(g).toLowerCase()===name.toLowerCase());
+  if(taken||customGroups.length>=MAX_GROUPS){$("catMsg").textContent=t("catExists");$("catMsg").hidden=false;return}
+  const r=doc(gcol),data={name,at:Date.now()};
+  customGroups=[...customGroups,{id:r.id,...data}];
+  setDoc(r,data).catch(fail);
+  fillGroupSelects();render();
+  // If the dialog was opened from a group dropdown, pick the new category there and close.
+  if(catFor){catFor.value=name;catFor.dataset.last=name;$("dlgCat").close()}
+  else{$("catName").value="";$("catMsg").hidden=true;renderCats()}
+};
+$("catList").onclick=e=>{
+  const b=e.target.closest("[data-cdel]");if(!b)return;
+  const c=customGroups.find(x=>x.id===b.dataset.cdel);if(!c)return;
+  // Foods in this category move to "Other" so they keep a valid group.
+  for(const f of foods.values())if(f.group===c.name)save(f.id,{group:"Other"});
+  customGroups=customGroups.filter(x=>x.id!==c.id);
+  deleteDoc(doc(gcol,c.id)).catch(fail);
+  fillGroupSelects();render();renderCats();
+};
+// "+ New category…" at the end of every group dropdown opens the dialog.
+document.addEventListener("change",e=>{
+  const s=e.target;if(!s.classList||!s.classList.contains("grpSel"))return;
+  if(s.value===NEW_GROUP){s.value=s.dataset.last||allGroups()[0];openCats(s)}
+  else s.dataset.last=s.value;
+});
 
 // ----- Shop -----
 $("vShop").onclick=e=>{
@@ -391,10 +442,17 @@ $("loginF").onsubmit=async e=>{
 onAuthStateChanged(auth,user=>{
   if(unsub){unsub();unsub=null}
   if(dunsub){dunsub();dunsub=null}
+  if(gunsub){gunsub();gunsub=null}
   $("login").hidden=!!user;$("app").hidden=!user;
-  if(!user){foods=new Map();dishes=new Map();return}
+  if(!user){foods=new Map();dishes=new Map();customGroups=[];return}
   try{const v=localStorage.getItem("shopView");if(v==="shop"||v==="dishes")show(v)}catch(e){}
   render();
+  gunsub=onSnapshot(gcol,snap=>{
+    const a=[];
+    snap.forEach(d=>{const x=d.data()||{};if(typeof x.name==="string"&&x.name)a.push({id:d.id,name:x.name,at:Number(x.at)||0})});
+    customGroups=a.sort((p,q)=>p.at-q.at||p.name.localeCompare(q.name));
+    fillGroupSelects();render();if($("dlgCat").open)renderCats();
+  },()=>{});
   dunsub=onSnapshot(dcol,snap=>{
     const m=new Map();
     snap.forEach(d=>{const x=d.data()||{};if(typeof x.name!=="string")return;
