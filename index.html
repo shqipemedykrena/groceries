@@ -79,6 +79,7 @@
     <div id="dishes"></div>
   </section>
   <section id="vShop" hidden>
+    <div class="storebar"><div id="stores" class="stores"></div><button type="button" class="link" id="orderBtn" data-t="orderBtn" hidden></button></div>
     <div id="cooking" class="cooking" hidden></div>
     <div class="shop">
       <div class="col list"><h2><span data-t="toGet"></span> <small id="nL"></small></h2><div id="lst"></div></div>
@@ -116,6 +117,16 @@
       <button type="submit" class="btn" data-t="save"></button>
     </div>
   </form>
+</dialog>
+<dialog id="dlgOrder">
+  <h3 id="orderTitle"></h3>
+  <p class="hint" data-t="orderHint"></p>
+  <div id="orderList"></div>
+  <div class="acts">
+    <button type="button" class="del" id="orderReset" data-t="reset"></button>
+    <button type="button" class="btn ghost" id="orderCancel" data-t="cancel"></button>
+    <button type="button" class="btn" id="orderSave" data-t="save"></button>
+  </div>
 </dialog>
 <dialog id="dlgCat">
   <h3 data-t="categories"></h3>

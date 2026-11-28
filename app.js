@@ -10,7 +10,7 @@ const T={
 sq:{appName:"Pazari ynë",tagline:"Lista e familjes",tabFoods:"Ushqimet",tabDishes:"Gatimet",tabShop:"Pazari",
  loginIntro:"Hyr një herë. Aplikacioni të mban mend.",idLabel:"ID-ja jote",passphrase:"Fraza sekrete",numbers8:"8 shifrat",signIn:"Hyr",need8:"Shkruaj saktësisht 8 shifra.",forgotInfo:"Harrove frazën ose shifrat? Pyet administratorin e listës.",captcha:"Mbrohet nga reCAPTCHA e Google.",
  badLogin:"ID-ja, fraza ose shifrat nuk janë të sakta.",waitMin:m=>`Shumë përpjekje të gabuara. Prit ${m} min.`,tooMany:"Shumë përpjekje. Hyrja është ndalur përkohësisht. Provo më vonë.",noNet:"Nuk ka internet. Provo sërish kur të kesh sinjal.",
- addFind:"Shto ose gjej një ushqim",add:"Shto",foodsHint:"Prek rrethin për ta vënë ushqimin në listën e blerjes.",signOut:"Dil",categories:"Kategoritë",newCategory:"+ Kategori e re…",catName:"Emri i kategorisë",noCats:"Ende pa kategori të tuat.",catHint:"Ushqimet e një kategorie të fshirë kalojnë te Të tjera.",catExists:"Kjo kategori ekziston tashmë.",close:"Mbyll",
+ addFind:"Shto ose gjej një ushqim",add:"Shto",foodsHint:"Prek rrethin për ta vënë ushqimin në listën e blerjes.",signOut:"Dil",otherStore:"Dyqan tjetër",orderBtn:"Rendit kategoritë",orderTitle:n=>`Renditja te ${n}`,orderHint:"E para = afër hyrjes. E fundit = afër arkës.",reset:"Rikthe",up:"Më lart",down:"Më poshtë",categories:"Kategoritë",newCategory:"+ Kategori e re…",catName:"Emri i kategorisë",noCats:"Ende pa kategori të tuat.",catHint:"Ushqimet e një kategorie të fshirë kalojnë te Të tjera.",catExists:"Kjo kategori ekziston tashmë.",close:"Mbyll",
  noFoods:"Ende pa ushqime.<br>Shkruaj një emër lart, zgjidh grupin dhe shtyp Shto.",noMatch:n=>`Nuk ka ushqim me emrin “${n}”.<br>Shtyp Shto për ta ruajtur.`,
  newDishBtn:"+ Gatim i ri",dishesHint:"Shtyp “Shto në listë” dhe të gjithë përbërësit shkojnë në listën e blerjes.",noDishes:"Ende pa gatime.<br>Shtyp “Gatim i ri”, jepi një emër dhe zgjidh ushqimet.",
  addToList:"Shto në listë",onList:"✓ Në listë",edit:"Ndrysho",noFoodsYet:"Ende pa ushqime",newDish:"Gatim i ri",editDish:"Ndrysho gatimin",dishName:"Emri i gatimit",dishExample:"P.sh. Tavë kosi",
@@ -25,7 +25,7 @@ sq:{appName:"Pazari ynë",tagline:"Lista e familjes",tabFoods:"Ushqimet",tabDish
 en:{appName:"Our Shopping",tagline:"The family list",tabFoods:"Foods",tabDishes:"Dishes",tabShop:"Shop",
  loginIntro:"Sign in once. The app remembers you.",idLabel:"Your ID",passphrase:"Passphrase",numbers8:"8 numbers",signIn:"Sign in",need8:"Type exactly 8 numbers.",forgotInfo:"Forgot your passphrase or numbers? Ask the list's admin.",captcha:"Protected by Google reCAPTCHA.",
  badLogin:"The ID, passphrase or numbers are not right.",waitMin:m=>`Too many wrong tries. Wait ${m} min.`,tooMany:"Too many tries. Sign-in is paused for a while. Try again later.",noNet:"No internet. Try again when you have signal.",
- addFind:"Add or find a food",add:"Add",foodsHint:"Tap the circle to put a food on the shopping list.",signOut:"Sign out",categories:"Categories",newCategory:"+ New category…",catName:"Category name",noCats:"No categories of your own yet.",catHint:"Foods in a deleted category move to Other.",catExists:"This category already exists.",close:"Close",
+ addFind:"Add or find a food",add:"Add",foodsHint:"Tap the circle to put a food on the shopping list.",signOut:"Sign out",otherStore:"Other store",orderBtn:"Set category order",orderTitle:n=>`Order at ${n}`,orderHint:"First = near the entrance. Last = near the checkout.",reset:"Reset",up:"Up",down:"Down",categories:"Categories",newCategory:"+ New category…",catName:"Category name",noCats:"No categories of your own yet.",catHint:"Foods in a deleted category move to Other.",catExists:"This category already exists.",close:"Close",
  noFoods:"No foods yet.<br>Type a name above, pick a group and tap Add.",noMatch:n=>`No food called “${n}”.<br>Tap Add to save it.`,
  newDishBtn:"+ New dish",dishesHint:"Tap “Add to list” and all foods of that dish go on the shopping list.",noDishes:"No dishes yet.<br>Tap “New dish”, give it a name and pick its foods.",
  addToList:"Add to list",onList:"✓ On list",edit:"Edit",noFoodsYet:"No foods yet",newDish:"New dish",editDish:"Edit dish",dishName:"Dish name",dishExample:"For example: Lentil soup",
@@ -40,7 +40,7 @@ en:{appName:"Our Shopping",tagline:"The family list",tabFoods:"Foods",tabDishes:
 nl:{appName:"Onze boodschappen",tagline:"De lijst van het gezin",tabFoods:"Producten",tabDishes:"Gerechten",tabShop:"Winkel",
  loginIntro:"Log één keer in. De app onthoudt je.",idLabel:"Jouw ID",passphrase:"Wachtzin",numbers8:"8 cijfers",signIn:"Inloggen",need8:"Typ precies 8 cijfers.",forgotInfo:"Wachtzin of cijfers vergeten? Vraag de beheerder van de lijst.",captcha:"Beschermd door Google reCAPTCHA.",
  badLogin:"ID, wachtzin of cijfers kloppen niet.",waitMin:m=>`Te vaak fout geprobeerd. Wacht ${m} min.`,tooMany:"Te veel pogingen. Inloggen is tijdelijk gepauzeerd. Probeer het later opnieuw.",noNet:"Geen internet. Probeer het opnieuw als je bereik hebt.",
- addFind:"Product toevoegen of zoeken",add:"Toevoegen",foodsHint:"Tik op het rondje om een product op de boodschappenlijst te zetten.",signOut:"Uitloggen",categories:"Categorieën",newCategory:"+ Nieuwe categorie…",catName:"Naam van de categorie",noCats:"Nog geen eigen categorieën.",catHint:"Producten uit een verwijderde categorie gaan naar Overig.",catExists:"Deze categorie bestaat al.",close:"Sluiten",
+ addFind:"Product toevoegen of zoeken",add:"Toevoegen",foodsHint:"Tik op het rondje om een product op de boodschappenlijst te zetten.",signOut:"Uitloggen",otherStore:"Andere winkel",orderBtn:"Volgorde instellen",orderTitle:n=>`Volgorde bij ${n}`,orderHint:"Eerste = bij de ingang. Laatste = bij de kassa.",reset:"Herstellen",up:"Omhoog",down:"Omlaag",categories:"Categorieën",newCategory:"+ Nieuwe categorie…",catName:"Naam van de categorie",noCats:"Nog geen eigen categorieën.",catHint:"Producten uit een verwijderde categorie gaan naar Overig.",catExists:"Deze categorie bestaat al.",close:"Sluiten",
  noFoods:"Nog geen producten.<br>Typ hierboven een naam, kies een groep en tik op Toevoegen.",noMatch:n=>`Geen product met de naam “${n}”.<br>Tik op Toevoegen om het op te slaan.`,
  newDishBtn:"+ Nieuw gerecht",dishesHint:"Tik op “Op de lijst” en alle producten van dat gerecht komen op de boodschappenlijst.",noDishes:"Nog geen gerechten.<br>Tik op “Nieuw gerecht”, geef het een naam en kies de producten.",
  addToList:"Op de lijst",onList:"✓ Op de lijst",edit:"Wijzigen",noFoodsYet:"Nog geen producten",newDish:"Nieuw gerecht",editDish:"Gerecht wijzigen",dishName:"Naam van het gerecht",dishExample:"Bijvoorbeeld: Linzensoep",
@@ -55,7 +55,7 @@ nl:{appName:"Onze boodschappen",tagline:"De lijst van het gezin",tabFoods:"Produ
 de:{appName:"Unser Einkauf",tagline:"Die Liste der Familie",tabFoods:"Lebensmittel",tabDishes:"Gerichte",tabShop:"Einkauf",
  loginIntro:"Einmal anmelden. Die App merkt sich dich.",idLabel:"Deine ID",passphrase:"Passphrase",numbers8:"8 Ziffern",signIn:"Anmelden",need8:"Gib genau 8 Ziffern ein.",forgotInfo:"Passphrase oder Ziffern vergessen? Frag den Verwalter der Liste.",captcha:"Geschützt durch Google reCAPTCHA.",
  badLogin:"ID, Passphrase oder Ziffern stimmen nicht.",waitMin:m=>`Zu viele falsche Versuche. Warte ${m} Min.`,tooMany:"Zu viele Versuche. Die Anmeldung ist vorübergehend gesperrt. Versuche es später erneut.",noNet:"Kein Internet. Versuche es erneut, wenn du Empfang hast.",
- addFind:"Lebensmittel hinzufügen oder suchen",add:"Hinzufügen",foodsHint:"Tippe auf den Kreis, um ein Lebensmittel auf die Einkaufsliste zu setzen.",signOut:"Abmelden",categories:"Kategorien",newCategory:"+ Neue Kategorie…",catName:"Name der Kategorie",noCats:"Noch keine eigenen Kategorien.",catHint:"Lebensmittel einer gelöschten Kategorie wandern zu Sonstiges.",catExists:"Diese Kategorie gibt es schon.",close:"Schließen",
+ addFind:"Lebensmittel hinzufügen oder suchen",add:"Hinzufügen",foodsHint:"Tippe auf den Kreis, um ein Lebensmittel auf die Einkaufsliste zu setzen.",signOut:"Abmelden",otherStore:"Anderer Laden",orderBtn:"Reihenfolge festlegen",orderTitle:n=>`Reihenfolge bei ${n}`,orderHint:"Erste = am Eingang. Letzte = an der Kasse.",reset:"Zurücksetzen",up:"Nach oben",down:"Nach unten",categories:"Kategorien",newCategory:"+ Neue Kategorie…",catName:"Name der Kategorie",noCats:"Noch keine eigenen Kategorien.",catHint:"Lebensmittel einer gelöschten Kategorie wandern zu Sonstiges.",catExists:"Diese Kategorie gibt es schon.",close:"Schließen",
  noFoods:"Noch keine Lebensmittel.<br>Gib oben einen Namen ein, wähle eine Gruppe und tippe auf Hinzufügen.",noMatch:n=>`Kein Lebensmittel namens „${n}“.<br>Tippe auf Hinzufügen, um es zu speichern.`,
  newDishBtn:"+ Neues Gericht",dishesHint:"Tippe auf „Auf die Liste“ und alle Zutaten des Gerichts kommen auf die Einkaufsliste.",noDishes:"Noch keine Gerichte.<br>Tippe auf „Neues Gericht“, gib ihm einen Namen und wähle die Zutaten.",
  addToList:"Auf die Liste",onList:"✓ Auf der Liste",edit:"Ändern",noFoodsYet:"Noch keine Zutaten",newDish:"Neues Gericht",editDish:"Gericht ändern",dishName:"Name des Gerichts",dishExample:"Zum Beispiel: Linsensuppe",
@@ -124,15 +124,31 @@ const fs=initializeFirestore(app,{localCache:persistentLocalCache({tabManager:pe
 const col=collection(fs,"foods");
 const dcol=collection(fs,"dishes");
 const gcol=collection(fs,"groups");
+const scol=collection(fs,"stores");
 
-let foods=new Map(), dishes=new Map(), editId=null, view="foods", unsub=null, dunsub=null, gunsub=null, catFor=null, draft=null, toastT=null, noteKey="", flying=new Set();
+let foods=new Map(), dishes=new Map(), editId=null, view="foods", unsub=null, dunsub=null, gunsub=null, sunsub=null, catFor=null, draft=null, toastT=null, noteKey="", flying=new Set();
 const toast=m=>{$("toast").textContent=m;$("toast").hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>$("toast").hidden=true,2200)};
 const note=k=>{noteKey=k||"";$("note").hidden=!k;$("note").textContent=k?t(k):""};
 const lmsg=m=>{$("lMsg").hidden=!m;$("lMsg").textContent=m||""};
 
 const grpIdx=g=>{const a=allGroups(),i=a.indexOf(g);return i<0?a.length-1:i};
 const sorted=arr=>arr.sort((a,b)=>grpIdx(a.group)-grpIdx(b.group)||a.name.localeCompare(b.name));
-const byGroup=arr=>{const m=new Map();for(const f of sorted(arr)){const g=allGroups().includes(f.group)?f.group:"Other";if(!m.has(g))m.set(g,[]);m.get(g).push(f)}return m};
+// Groups foods by category. "order" is the list of categories to follow (default: the standard order).
+const byGroup=(arr,order=allGroups())=>{
+  const pos=g=>{const i=order.indexOf(g);return i<0?order.length:i},m=new Map();
+  const list=arr.map(f=>({f,g:order.includes(f.group)?f.group:"Other"})).sort((a,b)=>pos(a.g)-pos(b.g)||a.f.name.localeCompare(b.f.name));
+  for(const{f,g}of list){if(!m.has(g))m.set(g,[]);m.get(g).push(f)}
+  return m;
+};
+
+// ----- Stores: each store has its own category order, shared between the phones -----
+const STORES=[{id:"ah",name:"Albert Heijn"},{id:"jumbo",name:"Jumbo"},{id:"aldi",name:"Aldi"},{id:"plus",name:"Plus"},{id:"other",name:null}];
+let storeOrders=new Map(), curStore="other", orderDraft=null;
+try{const v=localStorage.getItem("store");if(STORES.some(x=>x.id===v))curStore=v}catch(e){}
+const storeName=id=>{const x=STORES.find(y=>y.id===id);return x&&x.name?x.name:t("otherStore")};
+// The saved order for a store, with new categories added at the end and removed ones dropped.
+const orderFor=id=>{const all=allGroups(),saved=(storeOrders.get(id)||[]).filter(g=>all.includes(g));return [...saved,...all.filter(g=>!saved.includes(g))]};
+const shopOrder=()=>curStore==="other"?allGroups():orderFor(curStore);
 const fail=e=>note(e&&e.code==="permission-denied"?"denied":"saveFail");
 
 // Writes are not awaited: the screen updates at once, and Firebase sends them when there is signal.
@@ -201,13 +217,18 @@ function renderDishes(){
 }
 function itemsHtml(arr,withBanner=false){
   let h="";
-  for(const[g,list]of byGroup(arr)){
+  for(const[g,list]of byGroup(arr,shopOrder())){
     h+=grpHead(g,withBanner);
     for(const f of list)h+=`<button class="item" data-move="${esc(f.id)}"${flying.has(f.id)?' data-flying="1"':""}>${f.qty>1?`<span class="q">${esc(f.qty)}×</span>`:""}<span class="n">${esc(f.name)}</span></button>`;
   }
   return h;
 }
+function renderStores(){
+  $("stores").innerHTML=STORES.map(x=>`<button type="button" class="store${x.id===curStore?" on":""}" data-store="${x.id}" aria-pressed="${x.id===curStore}">${esc(storeName(x.id))}</button>`).join("");
+  $("orderBtn").hidden=curStore==="other";
+}
 function renderShop(){
+  renderStores();
   const on=[...foods.values()].filter(f=>f.onList);
   const L=on.filter(f=>!f.inBasket),B=on.filter(f=>f.inBasket);
   $("nL").textContent=L.length;$("nB").textContent=B.length;
@@ -343,6 +364,29 @@ document.addEventListener("change",e=>{
   else s.dataset.last=s.value;
 });
 
+// ----- Store picker and category order -----
+$("stores").onclick=e=>{
+  const b=e.target.closest("[data-store]");if(!b)return;
+  curStore=b.dataset.store;try{localStorage.setItem("store",curStore)}catch(e){}
+  renderShop();
+};
+function renderOrder(){
+  $("orderList").innerHTML=orderDraft.map((g,i)=>`<div class="row"><span class="name">${i+1}. ${esc(gName(g))}</span><span class="step"><button type="button" data-up="${i}" aria-label="${esc(t("up"))}"${i===0?" disabled":""}>▲</button><button type="button" data-down="${i}" aria-label="${esc(t("down"))}"${i===orderDraft.length-1?" disabled":""}>▼</button></span></div>`).join("");
+}
+$("orderBtn").onclick=()=>{orderDraft=orderFor(curStore);$("orderTitle").textContent=t("orderTitle",storeName(curStore));renderOrder();$("dlgOrder").showModal()};
+$("orderList").onclick=e=>{
+  const b=e.target.closest("button");if(!b||b.disabled)return;
+  const i=Number(b.dataset.up??b.dataset.down),j=b.dataset.up!==undefined?i-1:i+1;
+  [orderDraft[i],orderDraft[j]]=[orderDraft[j],orderDraft[i]];renderOrder();
+};
+$("orderReset").onclick=()=>{orderDraft=allGroups();renderOrder()};
+$("orderCancel").onclick=()=>$("dlgOrder").close();
+$("orderSave").onclick=()=>{
+  storeOrders.set(curStore,[...orderDraft]);
+  setDoc(doc(scol,curStore),{order:[...orderDraft]}).catch(fail);
+  $("dlgOrder").close();renderShop();
+};
+
 // ----- Shop -----
 $("vShop").onclick=e=>{
   const b=e.target.closest("[data-move]");if(!b)return;
@@ -447,10 +491,16 @@ onAuthStateChanged(auth,user=>{
   if(unsub){unsub();unsub=null}
   if(dunsub){dunsub();dunsub=null}
   if(gunsub){gunsub();gunsub=null}
+  if(sunsub){sunsub();sunsub=null}
   $("login").hidden=!!user;$("app").hidden=!user;
   if(!user){foods=new Map();dishes=new Map();customGroups=[];return}
   try{const v=localStorage.getItem("shopView");if(v==="shop"||v==="dishes")show(v)}catch(e){}
   render();
+  sunsub=onSnapshot(scol,snap=>{
+    const m=new Map();
+    snap.forEach(d=>{const x=d.data()||{};if(Array.isArray(x.order))m.set(d.id,x.order.filter(g=>typeof g==="string"))});
+    storeOrders=m;renderShop();
+  },()=>{});
   gunsub=onSnapshot(gcol,snap=>{
     const a=[];
     snap.forEach(d=>{const x=d.data()||{};if(typeof x.name==="string"&&x.name)a.push({id:d.id,name:x.name,at:Number(x.at)||0})});
