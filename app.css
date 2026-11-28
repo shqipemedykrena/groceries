@@ -132,3 +132,8 @@ dialog input,dialog select{width:100%}
 #catList .del{margin-right:0}
 #catMsg{margin:10px 0 0}
 .foot{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+/* Picture banner as a category title */
+.grp.ban{display:flex;align-items:center;height:64px;margin:18px 0 6px;padding:0 0 0 14px;border-radius:14px;background-color:#f6dce2;background-repeat:no-repeat;background-position:left center;background-size:auto 100%;color:#7b2d3e;font-size:18px;overflow:hidden}
+.grp.ban span{text-shadow:0 0 6px #f6dce2,0 0 6px #f6dce2}
+.ban-baby{background-image:url(banner-baby.jpg)}
+.col .grp.ban{height:46px;margin:12px 0 6px;padding-left:10px;border-radius:12px;font-size:14px}

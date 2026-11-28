@@ -76,6 +76,10 @@ const gName=g=>T[lang].groups[GROUPS.indexOf(g)]??g;
 let customGroups=[]; // [{id,name,at}]
 const allGroups=()=>[...GROUPS.slice(0,-1),...customGroups.map(c=>c.name).filter(n=>!GROUPS.includes(n)),"Other"];
 const NEW_GROUP="__new__";
+// Categories with a picture banner as their title. Matched on the category name, in any letter case.
+const BANNERS={baby:["bebat","bebet","bebe","bebja","bebi","baby","babies","baby's","babys"]};
+const bannerOf=g=>{const n=String(g).trim().toLowerCase();for(const k in BANNERS)if(BANNERS[k].includes(n))return k;return""};
+const grpHead=(g,withBanner=true)=>{const b=withBanner?bannerOf(g):"";return `<div class="grp${b?" ban ban-"+b:""}"><span>${esc(gName(g))}</span></div>`};
 
 const $=id=>document.getElementById(id);
 // FRAMEGUARD: the app refuses to run inside another website's frame (stops click-tricking).
@@ -172,7 +176,7 @@ function renderFoods(){
   if(!arr.length){$("foods").innerHTML=`<div class="empty">${t("noMatch",esc(raw))}</div>`;return}
   let h="";
   for(const[g,list]of byGroup(arr)){
-    h+=`<div class="grp">${esc(gName(g))}</div>`;
+    h+=grpHead(g);
     for(const f of list){
       h+=`<div class="row${f.onList?" on":""}">
         <button class="tick" data-tog="${esc(f.id)}" aria-label="${esc(f.name)}"><span>${f.onList?"✓":""}</span></button>
@@ -195,10 +199,10 @@ function renderDishes(){
       <button class="btn" data-dadd="${esc(d.id)}">${esc(d.planned?t("onList"):t("addToList"))}</button>
     </div>`}).join("");
 }
-function itemsHtml(arr){
+function itemsHtml(arr,withBanner=false){
   let h="";
   for(const[g,list]of byGroup(arr)){
-    h+=`<div class="grp">${esc(gName(g))}</div>`;
+    h+=grpHead(g,withBanner);
     for(const f of list)h+=`<button class="item" data-move="${esc(f.id)}"${flying.has(f.id)?' data-flying="1"':""}>${f.qty>1?`<span class="q">${esc(f.qty)}×</span>`:""}<span class="n">${esc(f.name)}</span></button>`;
   }
   return h;
@@ -207,7 +211,7 @@ function renderShop(){
   const on=[...foods.values()].filter(f=>f.onList);
   const L=on.filter(f=>!f.inBasket),B=on.filter(f=>f.inBasket);
   $("nL").textContent=L.length;$("nB").textContent=B.length;
-  $("lst").innerHTML=on.length?(L.length?itemsHtml(L):`<div class="all">${esc(t("allDone"))}</div>`):`<div class="empty">${esc(t("listEmpty"))}</div>`;
+  $("lst").innerHTML=on.length?(L.length?itemsHtml(L,true):`<div class="all">${esc(t("allDone"))}</div>`):`<div class="empty">${esc(t("listEmpty"))}</div>`;
   $("bsk").innerHTML=B.length?itemsHtml(B):`<div class="empty">${esc(t("tapWhenIn"))}</div>`;
   $("doneBar").hidden=!B.length||view!=="shop";
 }

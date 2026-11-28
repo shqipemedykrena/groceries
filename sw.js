@@ -1,10 +1,10 @@
 // Keeps the app's own files on the phone so it opens even with bad signal.
 // Change VERSION when you publish new files, so phones pick up the update.
-const VERSION = "v10";
+const VERSION = "v11";
 const FILES = [
   "./", "index.html", "app.css", "app.js", "config.js", "manifest.webmanifest",
   "vendor/firebase-app.js", "vendor/firebase-app-check.js", "vendor/firebase-auth.js", "vendor/firebase-firestore.js",
-  "fonts/figtree.woff2", "header.jpg", "eagle-1.png", "eagle-2.png",
+  "fonts/figtree.woff2", "header.jpg", "banner-baby.jpg", "eagle-1.png", "eagle-2.png",
   "icon-180.png", "icon-192.png", "icon-512.png"
 ];
 
