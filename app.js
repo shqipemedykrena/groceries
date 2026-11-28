@@ -224,7 +224,7 @@ function itemsHtml(arr,withBanner=false){
   return h;
 }
 function renderStores(){
-  $("stores").innerHTML=STORES.map(x=>`<button type="button" class="store${x.id===curStore?" on":""}" data-store="${x.id}" aria-pressed="${x.id===curStore}">${esc(storeName(x.id))}</button>`).join("");
+  $("stores").innerHTML=STORES.map(x=>`<button type="button" class="store store-${x.id}${x.id===curStore?" on":""}" data-store="${x.id}" aria-pressed="${x.id===curStore}">${esc(storeName(x.id))}</button>`).join("");
   $("orderBtn").hidden=curStore==="other";
 }
 function renderShop(){
