@@ -132,11 +132,26 @@ dialog input,dialog select{width:100%}
 #catList .del{margin-right:0}
 #catMsg{margin:10px 0 0}
 .foot{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
-/* Picture banner as a category title */
-.grp.ban{display:flex;align-items:center;height:64px;margin:18px 0 6px;padding:0 0 0 14px;border-radius:14px;background-color:#f6dce2;background-repeat:no-repeat;background-position:left center;background-size:auto 100%;color:#7b2d3e;font-size:18px;overflow:hidden}
-.grp.ban span{text-shadow:0 0 6px #f6dce2,0 0 6px #f6dce2}
-.ban-baby{background-image:url(banner-baby.jpg)}
-.col .grp.ban{height:46px;margin:12px 0 6px;padding-left:10px;border-radius:12px;font-size:14px}
+/* Picture banner as a category title. Each banner sets its own background (--bb), text colour (--bt) and picture (--bi).
+   The name comes first; the picture starts right after it, so long names never cover the items. */
+.grp.ban{display:flex;align-items:center;gap:10px;height:64px;margin:18px 0 6px;padding:0 0 0 14px;border-radius:14px;background:var(--bb,#f6dce2);color:var(--bt,#7b2d3e);font-size:18px;overflow:hidden}
+.grp.ban span{flex:none;max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.grp.ban i{flex:1;align-self:stretch;background-image:var(--bi);background-repeat:no-repeat;background-size:auto 100%;background-position:-76px center}
+.ban-baby{--bb:#f6dce2;--bt:#7b2d3e;--bi:url(banner-baby.jpg)}
+.ban-fruit{--bb:#fddccd;--bt:#542814;--bi:url(banner-fruit.jpg)}
+.ban-veg{--bb:#dff5cd;--bt:#36541d;--bi:url(banner-veg.jpg)}
+.ban-bread{--bb:#fdf5e2;--bt:#54492e;--bi:url(banner-bread.jpg)}
+.ban-dairy{--bb:#cee8fc;--bt:#173954;--bi:url(banner-dairy.jpg)}
+.ban-meat{--bb:#f7dce3;--bt:#542e38;--bi:url(banner-meat.jpg)}
+.ban-fish{--bb:#caf4f3;--bt:#1a5453;--bi:url(banner-fish.jpg)}
+.ban-frozen{--bb:#d0e9fc;--bt:#193b54;--bi:url(banner-frozen.jpg)}
+.ban-pantry{--bb:#f6e0c4;--bt:#543610;--bi:url(banner-pantry.jpg)}
+.ban-drinks{--bb:#d9fbed;--bt:#275441;--bi:url(banner-drinks.jpg)}
+.ban-snacks{--bb:#fdf0b7;--bt:#544500;--bi:url(banner-snacks.jpg)}
+.ban-house{--bb:#e4d7fc;--bt:#342354;--bi:url(banner-house.jpg)}
+.ban-other{--bb:#e5e5e6;--bt:#3c3c42;--bi:url(banner-other.jpg)}
+.col .grp.ban{height:46px;gap:6px;margin:12px 0 6px;padding-left:10px;border-radius:12px;font-size:14px}
+.col .grp.ban i{background-position:-55px center}
 /* Store picker */
 .storebar{margin-bottom:10px}
 .stores{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}

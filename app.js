@@ -78,8 +78,10 @@ const allGroups=()=>[...GROUPS.slice(0,-1),...customGroups.map(c=>c.name).filter
 const NEW_GROUP="__new__";
 // Categories with a picture banner as their title. Matched on the category name, in any letter case.
 const BANNERS={baby:["bebat","bebet","bebe","bebja","bebi","baby","babies","baby's","babys"]};
-const bannerOf=g=>{const n=String(g).trim().toLowerCase();for(const k in BANNERS)if(BANNERS[k].includes(n))return k;return""};
-const grpHead=(g,withBanner=true)=>{const b=withBanner?bannerOf(g):"";return `<div class="grp${b?" ban ban-"+b:""}"><span>${esc(gName(g))}</span></div>`};
+// The built-in categories each have their own banner.
+const GROUP_BANNERS={"Fruit":"fruit","Vegetables":"veg","Bread":"bread","Dairy & Eggs":"dairy","Meat":"meat","Fish":"fish","Pantry":"pantry","Frozen":"frozen","Drinks":"drinks","Snacks":"snacks","Household":"house","Other":"other"};
+const bannerOf=g=>{if(GROUP_BANNERS[g])return GROUP_BANNERS[g];const n=String(g).trim().toLowerCase();for(const k in BANNERS)if(BANNERS[k].includes(n))return k;return""};
+const grpHead=(g,withBanner=true)=>{const b=withBanner?bannerOf(g):"";return `<div class="grp${b?" ban ban-"+b:""}"><span>${esc(gName(g))}</span>${b?"<i></i>":""}</div>`};
 
 const $=id=>document.getElementById(id);
 // FRAMEGUARD: the app refuses to run inside another website's frame (stops click-tricking).
