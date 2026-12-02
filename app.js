@@ -77,7 +77,11 @@ let customGroups=[]; // [{id,name,at}]
 const allGroups=()=>[...GROUPS.slice(0,-1),...customGroups.map(c=>c.name).filter(n=>!GROUPS.includes(n)),"Other"];
 const NEW_GROUP="__new__";
 // Categories with a picture banner as their title. Matched on the category name, in any letter case.
-const BANNERS={baby:["bebat","bebet","bebe","bebja","bebi","baby","babies","baby's","babys"]};
+const BANNERS={
+  baby:["bebat","bebet","bebe","bebja","bebi","baby","babies","baby's","babys"],
+  fridge:["frigorifer","frigoriferi","frigo","fridge","koelkast","kühlschrank","kuhlschrank"],
+  cosmetics:["kozmetike","kozmetikë","kozmetika","kozmetik","cosmetics","cosmetica","kosmetik"]
+};
 // The built-in categories each have their own banner.
 const GROUP_BANNERS={"Fruit":"fruit","Vegetables":"veg","Bread":"bread","Dairy & Eggs":"dairy","Meat":"meat","Fish":"fish","Pantry":"pantry","Frozen":"frozen","Drinks":"drinks","Snacks":"snacks","Household":"house","Other":"other"};
 const bannerOf=g=>{if(GROUP_BANNERS[g])return GROUP_BANNERS[g];const n=String(g).trim().toLowerCase();for(const k in BANNERS)if(BANNERS[k].includes(n))return k;return""};

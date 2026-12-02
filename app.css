@@ -150,6 +150,8 @@ dialog input,dialog select{width:100%}
 .ban-snacks{--bb:#fdf0b7;--bt:#544500;--bi:url(banner-snacks.jpg)}
 .ban-house{--bb:#e4d7fc;--bt:#342354;--bi:url(banner-house.jpg)}
 .ban-other{--bb:#e5e5e6;--bt:#3c3c42;--bi:url(banner-other.jpg)}
+.ban-cosmetics{--bb:#d6ecfc;--bt:#213f54;--bi:url(banner-cosmetics.jpg)}
+.ban-fridge{--bb:#d8ddf6;--bt:#2b3254;--bi:url(banner-fridge.jpg)}
 .col .grp.ban{height:46px;gap:6px;margin:12px 0 6px;padding-left:10px;border-radius:12px;font-size:14px}
 .col .grp.ban i{background-position:-55px center}
 /* Store picker */
